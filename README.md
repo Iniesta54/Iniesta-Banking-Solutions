@@ -59,8 +59,10 @@ The application includes demonstration accounts:
 | jd | 2222 |
 | stw | 3333 |
 | ss | 4444 |
+| ih | 1902 |
+| th | 1987 |
 
-These are sample credentials included in the JavaScript source code. They are not secure authentication credentials.
+These are sample credentials included in the JavaScript source code. They are not secure authentication credentials but you can log in using them, request a loan and send money to the existing accounts in the financial istitution.
 
 ## 🚀 Getting Started
 
